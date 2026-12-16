@@ -12,10 +12,13 @@ He trabajado con procesos ETL, depuración de bases de datos y reportes, y tengo
 | Automatización (experiencia laboral) | Power Automate |
 | Proyectos académicos | C#, Linux, Docker, MariaDB, PHP |
 
-## Proyectos en preparación
+## Proyectos
+
+- **[API bancaria en .NET](https://github.com/NicolasRico28/software-api-bancaria-dotnet):** API REST en equipo con C#, Entity Framework Core y SQL Server. Participé en el modelado de datos.
+
+## En preparación
 
 - **BankTheRichBoy:** máquina virtual vulnerable para retos de ciberseguridad (CTF). En desarrollo.
-- **API bancaria en .NET:** proyecto en equipo; participé en el modelado de datos. Pendiente de publicar.
 
 ## Experiencia
 
